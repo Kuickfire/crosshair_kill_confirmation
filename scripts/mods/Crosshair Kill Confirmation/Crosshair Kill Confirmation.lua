@@ -103,6 +103,7 @@ mod.unit_category = function(unit)
     breed_categories["beastmen_ungor_archer"] = "normal"
     breed_categories["critter_rat"] = "normal"
     breed_categories["critter_pig"] = "normal"
+    breed_categories["skaven_loot_rat"] = "special"
 
 for breed_name, breed in pairs(Breeds) do
     if breed.boss then
